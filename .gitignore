@@ -1,0 +1,5 @@
+node_modules
+dist
+*.tsbuildinfo
+# 114 full-size PNGs (~90 MB); regenerate with: node scripts/export-screens.mjs
+design-export

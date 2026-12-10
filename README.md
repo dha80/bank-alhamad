@@ -9,17 +9,13 @@
 
 </div>
 
-<p align="center">
-  <img src="docs/screenshots/mobile-home.png" width="230" alt="الشاشة الرئيسية">
-  <img src="docs/screenshots/mobile-card-design.png" width="230" alt="اختيار تصميم البطاقة">
-  <img src="docs/screenshots/mobile-cards-dark.png" width="230" alt="البطاقات - الوضع الداكن">
-</p>
-<p align="center">
-  <img src="docs/screenshots/desktop-home.png" width="760" alt="لوحة التحكم على الكمبيوتر">
-</p>
-<p align="center">
-  <img src="docs/screenshots/desktop-analytics-dark.png" width="760" alt="التحليلات - الوضع الداكن">
-</p>
+| | | |
+|:-:|:-:|:-:|
+| ![الشاشة الرئيسية](docs/screenshots/mobile-home.png) | ![تصميم البطاقة](docs/screenshots/mobile-card-design.png) | ![البطاقات - داكن](docs/screenshots/mobile-cards-dark.png) |
+
+![لوحة التحكم على الكمبيوتر](docs/screenshots/desktop-home.png)
+
+![التحليلات - الوضع الداكن](docs/screenshots/desktop-analytics-dark.png)
 
 <div dir="rtl">
 
