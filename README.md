@@ -102,3 +102,10 @@ scripts/
 ## English
 
 **Bank Alhamad** is a fully working Arabic (RTL) mobile-banking web app built with React 19, TypeScript and Vite from a Figma design. It covers 5-step onboarding with email verification, a dashboard with balance and recent activity, card management (limits, lock, replace, Apple Pay toggle), send money / pay bills, activity filters and search, spending analytics, and notifications. It is responsive (phone layout plus a desktop sidebar layout) and supports light and dark themes. Everything is a client-side demo persisted in `localStorage`; no real bank is involved.
+
+## 👤 Author
+
+**Dhafer Ahmed Alhamad**, Web Developer & UI/UX Designer
+
+[![GitHub](https://img.shields.io/badge/GitHub-dha80-181717?style=flat-square&logo=github)](https://github.com/dha80)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dhafer_Alhamad-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/%D8%B8%D8%A7%D9%81%D8%B1-%D8%A3%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D8%AD%D9%85%D8%AF-5b80382a6/)
